@@ -205,4 +205,4 @@ For support, email om118855@students.cavendish.co.zm or open an issue in the Git
 
 **Note**: This system is designed for educational and small business use. For production deployment, implement additional security measures including HTTPS, password hashing for staff credentials, and environment-based configuration.
 
-© 2025 Ohana Quantum Technologies. All rights reserved.
+© 2025 All rights reserved.
