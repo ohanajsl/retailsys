@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="staff.css?v=2.1">
+</head>
+<body>
+    <div class="animated-bg"></div>
+    <div class="wave"></div>
+    <div class="wave wave2"></div>
+    <div class="wave wave3"></div>
+    <div class="main-content">
+        <h1>Enter staff Details</h1>
+        <form action="staffLogin.php" method="POST">
+            <input type="password" name="staff_id" id="staff-pass" required placeholder="Enter Unique Credential">
+            <input type="submit" value="submit">
+        </form>
+        <div>
+            <button id="forgot">Forgot Staff Number?</button>
+            <p style="color: red;" id="forgot-message"></p>
+        </div>
+    </div>
+<script>
+    document.getElementById("forgot").addEventListener("click", function(event) {
+        const message = document.getElementById("forgot-message");
+        message.innerText = "CONTACT ADMINISTRATOR"
+    })
+</script>
+</body>
+</html>
